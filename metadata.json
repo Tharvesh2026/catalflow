@@ -1,0 +1,6 @@
+{
+  "name": "Catalog Flow Designer",
+  "description": "Analyze CustomerFacingServiceSpec YAML files and catalog ZIP archives in the browser to visualize RFS creation stages with Mermaid diagrams, input/output lineage tables, and validation findings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
